@@ -42,6 +42,7 @@ Las afirmaciones de aceptación se sustentan en **evidencias comprobables** cuan
 - [ ] Feedback y reviews aplicables resueltos.
 - [ ] ADR actualizado si cambió una decisión duradera.
 - [ ] Plan de rollback/recuperación si procede.
+- [ ] Si la recuperación exige material independiente, el Owner confirmó la [custodia](SECURITY.md#custodia-independiente-para-recuperación) y la guía privada indica cómo recuperar los archivos y cuándo actualizarlos. Registrar por separado el estado del ensayo de restauración.
 - [ ] Si se tocó producción: servicios ajenos intactos, baseline final sano y recursos experimentales eliminados (`CLEANUP=PASS`) o HOLD justificado.
 - [ ] Si se publicó Docker: solo GHCR con paquete PRIVATE y acceso mínimo, visibilidad verificada (`GHCR_PRIVATE=PASS`) o N/A.
 - [ ] PR mergeada bajo autorización.

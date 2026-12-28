@@ -9,6 +9,16 @@
 - Mantener datos reales fuera del repositorio y pruebas con fixtures sintéticos/sanitizados.
 - Un .gitignore **no es un control de seguridad suficiente**; revisar staged diffs y habilitar scanning apropiado.
 
+## Custodia independiente para recuperación
+
+Cuando la restauración de un proyecto personal dependa de una clave, un inventario o un marcador, el Owner guardará una copia de emergencia en su Bitwarden personal, separada del equipo y del disco protegidos. Usar adjuntos originales para el material binario. En otros ámbitos aplicar la política de custodia autorizada.
+
+1. En la guía privada de recuperación, indicar el nombre exacto de la entrada, los archivos y su función, la fecha de confirmación y los pasos para recuperar el servicio si se pierde el equipo de administración. En repositorios públicos usar solo referencias genéricas.
+2. Distinguir la confirmación de custodia del ensayo de restauración con los archivos recuperados. Registrar por separado fecha, alcance y resultado de cada comprobación. La custodia de las claves requiere conservar también las copias de datos.
+3. Tras cambiar una clave, el dispositivo o el marcador, actualizar la entrada y la guía. Mantener el material anterior mientras haya generaciones que lo necesiten. Registrar solo referencias autorizadas en la base de conocimiento privada.
+
+No incluir valores, adjuntos ni enlaces privados de la bóveda en repositorios, conversaciones, registros o bases de conocimiento. Esta política no concede a los agentes acceso a la bóveda.
+
 ## Agentes y herramientas
 
 - Autorización por recurso y operación, no por confianza en el modelo.
